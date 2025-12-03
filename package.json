@@ -1,0 +1,27 @@
+{
+  "name": "frontend-backend-feature-flag-example",
+  "version": "0.1.0",
+  "main": "server.js",
+  "author": "Mark C Allen <mark@markcallen.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@devcycle/nodejs-server-sdk": "^1.55.6",
+    "@openfeature/server-sdk": "^1.20.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jwt-email-issuer": "^1.0.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.0",
+    "rimraf": "^6.1.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "rimraf ./dist && tsc",
+    "start": "node dist/server.js"
+  }
+}
